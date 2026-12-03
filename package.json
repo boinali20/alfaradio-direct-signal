@@ -1,0 +1,15 @@
+{
+  "name": "alfaradio-direct-signaling",
+  "version": "1.0.0",
+  "description": "Serveur de signalisation WebSocket léger pour ALFARADIO DIRECT (Render / Railway / Docker)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
